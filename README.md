@@ -15,7 +15,7 @@ I am a former educator moving into cybersecurity, targeting IAM and security gov
 | ubuntu-lab | Ubuntu Server 24.04 LTS |
 | Network | VirtualBox NAT Network (VM-to-VM traffic), SSH through a port-forwarding rule |
 | Cloud | Free Microsoft Entra ID tenant (Azure) |
-| Tools | PowerShell (Active Directory module), ADUC, OpenSSH, sudo, auth.log, Entra admin center |
+| Tools | PowerShell (Active Directory module), ADUC, OpenSSH, sudo, auth.log, Entra admin center, Microsoft Authenticator |
 
 ## Projects
 
@@ -27,6 +27,7 @@ I am a former educator moving into cybersecurity, targeting IAM and security gov
 | 4 | [Mock user access review](projects/04-mock-access-review.md) | Access recertification, privilege creep, remediation, evidence |
 | 5 | [Building and reaching the Linux server](projects/05-ubuntu-build-and-ssh-access.md) | Troubleshooting, NAT vs NAT Network, port forwarding |
 | 6 | [Access review in Microsoft Entra ID](projects/06-entra-id-access-review.md) | Entra ID users and groups, department attribute, cloud access review, remediation |
+| 7 | [Multi-factor authentication in Microsoft Entra ID](projects/07-entra-id-mfa.md) | Security defaults, Microsoft Authenticator, sign-in and audit log verification |
 
 ## Themes across the lab
 
@@ -39,7 +40,7 @@ I am a former educator moving into cybersecurity, targeting IAM and security gov
 - Join the Linux server to the `billsec.local` domain
 - Add a Windows 11 client machine
 - Add an AD-authenticated VPN
-- More Microsoft Entra ID exercises (multi-factor authentication, conditional access, built-in access reviews on a trial)
+- More Microsoft Entra ID exercises (conditional access, built-in access reviews on a trial)
 - Security hardening pass (for example, key-only SSH)
 
 ## A note on security
